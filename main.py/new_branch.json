@@ -1,5 +1,8 @@
 {
     "name": "Jon",
-    "last-name": "Smow",
-    "old": 35
+    "last-name": "Snow",
+    "old": 35,
+    "day":5,
+    "month":12,
+    "year":2025
 }
